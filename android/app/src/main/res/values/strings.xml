@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bubble Soft</string>
+    <string name="title_activity_main">Bubble Soft</string>
+    <string name="package_name">com.bubblesoft.app</string>
+    <string name="custom_url_scheme">com.bubblesoft.app</string>
+</resources>
